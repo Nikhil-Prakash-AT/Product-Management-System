@@ -17,7 +17,7 @@
     if(id!=null){
       try {
         Class.forName("com.mysql.cj.jdbc.Driver");
-        Connection c = DriverManager.getConnection("jdbc:mysql://localhost:3306/productdb","root","YOUR_PWD");
+        Connection c = DriverManager.getConnection("jdbc:mysql://localhost:3306/productdb","root","Nikkie@1911");
         PreparedStatement ps = c.prepareStatement("SELECT * FROM products WHERE id=?");
         ps.setInt(1,Integer.parseInt(id));
         ResultSet rs = ps.executeQuery();
