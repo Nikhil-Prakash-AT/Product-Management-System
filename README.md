@@ -77,7 +77,7 @@ ProductManagementSystem/
  
 Step 1: Clone the Repository
   ```bash
-  git clone https://github.com/yourusername/ProductManagementSystem.git
+  git clone https://github.com/Nikhil-Prakash-AT/Product-Management-System.git
 
 Step 2: Import into Eclipse
 
